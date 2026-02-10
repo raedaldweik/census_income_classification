@@ -34,8 +34,9 @@ engagements.
 │   └── Stakeholder_deck.pdf           # Non-technical presentation
 ├── requirements.txt                  # Python dependencies
 └── README.md
+```
 
-
+---
 
 ## Methodology
 
