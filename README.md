@@ -4,34 +4,35 @@
 This project analyzes anonymized U.S. Census data to identify demographic and employment-related
 factors associated with earning more than $50,000 annually.
 
-The objective is not only to build an accurate predictive model, but to demonstrate a clear,
-interpretable, and reproducible data science workflow suitable for customer-facing analytics
+The objective is not only to build an accurate predictive model, but to demonstrate a **clear,
+interpretable, and reproducible data science workflow** suitable for customer-facing analytics
 engagements.
 
 ---
 
 ## Repository Structure
 
+```text
 ├── data/
-│ ├── census_income_learn.csv
-│ ├── census_income_test.csv
-│ └── census_income_metadata.txt
+│   ├── census_income_learn.csv        # Training dataset
+│   ├── census_income_test.csv         # Holdout test dataset
+│   └── census_income_metadata.txt     # Dataset documentation
 ├── notebooks/
-│ └── 01_eda.ipynb
+│   └── 01_eda.ipynb                   # End-to-end EDA and modeling notebook
 ├── outputs/
-│ ├── figures/
-│ ├── tables/
-│ └── model/
+│   ├── figures/                       # Saved plots and visualizations
+│   ├── tables/                        # Feature importance and evaluation tables
+│   └── model/                         # Trained model artifacts
 ├── src/
-│ ├── preprocess.py
-│ ├── train.py
-│ ├── predict.py
-│ ├── evaluate.py
-│ ├── explain.py
-│ └── settings.py
+│   ├── preprocess.py                 # Feature engineering logic
+│   ├── train.py                      # Model training and serialization
+│   ├── predict.py                    # Inference utilities
+│   ├── evaluate.py                   # Evaluation metrics and reporting
+│   ├── explain.py                    # Model explainability helpers
+│   └── settings.py                   # Centralized configuration
 ├── slides/
-│ └── Stakeholder_deck.pdf
-├── requirements.txt
+│   └── Stakeholder_deck.pdf           # Non-technical presentation
+├── requirements.txt                  # Python dependencies
 └── README.md
 
 
@@ -87,3 +88,5 @@ The close alignment between validation and test metrics indicates strong general
 - Integrate geographic indicators
 - Introduce interaction constraints for fairness analysis
 - Deploy model behind an API or dashboard interface
+
+
